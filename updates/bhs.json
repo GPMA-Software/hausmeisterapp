@@ -1,0 +1,11 @@
+{
+  "sha256": "6d3f1ca895834f6b5bacb5495d458828af5e63a96c12bca74a06236754e31b7b",
+  "minSdk": 26,
+  "versionName": "0.1.3",
+  "bytes": 3828173,
+  "schema": 1,
+  "apkUrl": "https://github.com/GPMA-Software/hausmeisterapp/releases/download/BHS_Hausmeister_App_013/app-bhs-release.apk",
+  "tenant": "bhs",
+  "packageName": "de.gpma.aussendienst.bhs",
+  "versionCode": 4
+}

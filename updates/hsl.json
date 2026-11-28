@@ -1,0 +1,11 @@
+{
+  "tenant": "hsl",
+  "packageName": "de.gpma.aussendienst.hsl",
+  "bytes": 4413805,
+  "schema": 1,
+  "versionCode": 6,
+  "versionName": "0.1.5",
+  "sha256": "5c55275a5bc36f646a5c58cae66e7bd34e7f86f19324e11cac30dbe8f304a80c",
+  "apkUrl": "https://github.com/GPMA-Software/hausmeisterapp/releases/download/HSL_Hausmeister_App_015/app-hsl-release.apk",
+  "minSdk": 26
+}

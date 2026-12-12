@@ -2,10 +2,10 @@
   "schema": 1,
   "tenant": "bioservice",
   "packageName": "de.gpma.aussendienst.bioservice",
-  "versionCode": 10,
-  "versionName": "0.1.9",
+  "versionCode": 11,
+  "versionName": "0.1.10",
   "minSdk": 26,
-  "bytes": 4677129,
-  "sha256": "7dd95cab587424a6a113fa71d809c696c885da04576ff8530f19fe2f508d90eb",
-  "apkUrl": "https://github.com/GPMA-Software/hausmeisterapp/releases/download/BIOSERVICE_Hausmeister_App_019/app-bioservice-release.apk"
+  "bytes": 4697973,
+  "sha256": "1ee1780fb7a0bcb7471aa37df82b88bb61d7bcedbd5429553d194da1f68cbcaf",
+  "apkUrl": "https://github.com/GPMA-Software/hausmeisterapp/releases/download/BIOSERVICE_Hausmeister_App_010/app-bioservice-release.apk"
 }

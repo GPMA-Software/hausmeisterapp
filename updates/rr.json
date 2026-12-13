@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "tenant": "rr",
+  "packageName": "de.gpma.aussendienst.rr",
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "minSdk": 26,
+  "bytes": 3780641,
+  "sha256": "82ecf232ba166f44251ae1a07a02d5e89d5fad8873fd75473b31fbd245d2b795",
+  "apkUrl": "https://github.com/GPMA-Software/hausmeisterapp/releases/download/RR_Hausmeister_App_010/app-rr-release.apk"
+}
